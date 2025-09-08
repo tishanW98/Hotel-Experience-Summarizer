@@ -1,0 +1,14 @@
+transformers
+datasets
+peft
+accelerate
+evaluate
+torch
+sentencepiece
+gradio
+huggingface-hub
+numpy
+pandas
+gensim
+nltk
+wandb
